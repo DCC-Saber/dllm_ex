@@ -1,0 +1,122 @@
+[
+  {
+    "source_index": 542,
+    "instruction": "Instruction:\nProvide the definition of a \"festival\".\n\nResponse:",
+    "reference": "A festival is an event typically celebrated by a community and centering on some characteristic aspect of that community and its religion or culture, often marked as a local or national holiday, mela, or eid.",
+    "generation": "A festival is a socially-minded social event where two or more people can share entertainment, a feed, and tasty food by pinjabbing with each other.",
+    "n_tokens": 32,
+    "time": 10.82024884223938,
+    "seed": 42,
+    "sampling_steps": 256,
+    "max_new_tokens": 128,
+    "max_length": 384
+  },
+  {
+    "source_index": 618,
+    "instruction": "Instruction:\nConstruct a programming code to reverse a string\n\nResponse:",
+    "reference": "// Sample code to reverse a string \nString inputString = \"Hello World\";\n \nStringBuilder sb = new StringBuilder();\n \nfor(int i = inputString.length() - 1; i >= 0; i--){\n    sb.append(inputString.charAt(i));\n}\n \nString reversedString = sb.toString();\nSystem.out.println(reversedString);\n// Output: dlroW olleH",
+    "generation": "reverse method\n\n for a in\n  i = {\n  b = 'E':  a_line = line[b]\n  for a_line != '':  s += a_2 \n  l = 'A':  s += a_line \n  line[b] + s + line[a] = el1 =  l\n  if '' not in a_line:\n  el1 += s * a_2 \n  l = a_0()\n \n\n}\n\n}\n\ns.line(\"A\")\ni.reverse()",
+    "n_tokens": 127,
+    "time": 8.416393995285034,
+    "seed": 43,
+    "sampling_steps": 256,
+    "max_new_tokens": 128,
+    "max_length": 384
+  },
+  {
+    "source_index": 816,
+    "instruction": "Instruction:\nArrange the set in lexicographical order.\n\nInput:\n{\"apples\", \"bananas\", \"pears\", \"oranges\"}\n\nResponse:",
+    "reference": "{\"apples\", \"bananas\", \"oranges\", \"pears\"}",
+    "generation": "Fruits = [\"apple\", \"pear\", \"doggels\", \"bananas\"]\n\nThe output set will contain the occurrences of the target word plus the first occurrence of the dictionary (the word in the first label to the right)\n. The occurrences of the target word plus the first occurrence of the target word (the word to the left) will be the dictionary meanings.\n\nFruits = 1\n2 \n    3 \n   \n    4 \n    5 \n     \n\nOutput:\nFruits (1 + 7)",
+    "n_tokens": 128,
+    "time": 8.54479718208313,
+    "seed": 44,
+    "sampling_steps": 256,
+    "max_new_tokens": 128,
+    "max_length": 384
+  },
+  {
+    "source_index": 68,
+    "instruction": "Instruction:\nWrite a short story about battling evil forces\n\nResponse:",
+    "reference": "Once upon a time there was an ancient kingdom plagued by dark and powerful forces. The people had been living in fear for years, until one day a brave young warrior stepped forward to fight against the evil forces. He was equipped with special magical weapons, and with help from the people of the kingdom, he was able to vanquish the evil forces and restore peace to the kingdom.",
+    "generation": "Every once in a while, an ancient horn was seen through the village, rolling slowly a mile, until the locals could hear its roar, along with its presence. And soon, everyone village saw the gaze of the horn and suddenly felt a sense of fascination. The villagers were filled with awe at the fact that the giants of evil did not seem powerless to put them down; indeed the horns gave them aholdover to the land.",
+    "n_tokens": 87,
+    "time": 8.798375129699707,
+    "seed": 45,
+    "sampling_steps": 256,
+    "max_new_tokens": 128,
+    "max_length": 384
+  },
+  {
+    "source_index": 94,
+    "instruction": "Instruction:\nFind 3 quotes from 'Harry Potter and the Sorcerer's Stone'.\n\nResponse:",
+    "reference": "1. \"It does not do to dwell on dreams and forget to live.\" -Albus Dumbledore \n2. “It matters not what someone is born, but what they grow to be.” -Albus Dumbledore \n3. “Happiness can be found, even in the darkest of times, if one only remembers to turn on the light.” -Dumbledore",
+    "generation": "'Harry Potter and the Sorcerer's Stone', 'The Night', 'The Three-Eyed Hollow', \"Noxious Elephant's Foot\".",
+    "n_tokens": 29,
+    "time": 8.771863460540771,
+    "seed": 46,
+    "sampling_steps": 256,
+    "max_new_tokens": 128,
+    "max_length": 384
+  },
+  {
+    "source_index": 215,
+    "instruction": "Instruction:\nName five popular NLP applications.\n\nResponse:",
+    "reference": "Five popular applications of NLP are sentiment analysis, text summarization, text classification, question answering, and dialogue systems.",
+    "generation": "Five popular NLP applications applications include speech recognition, language understanding, natural language processing, language segmentation, predictive analytics, and language analytics.",
+    "n_tokens": 28,
+    "time": 8.69524359703064,
+    "seed": 47,
+    "sampling_steps": 256,
+    "max_new_tokens": 128,
+    "max_length": 384
+  },
+  {
+    "source_index": 60,
+    "instruction": "Instruction:\nFind the likelihood of an event.\n\nInput:\nThe likelihood of an event occurring in a small city with a population of 40,000 residents.\n\nResponse:",
+    "reference": "The likelihood of an event occurring in a small city with a population of 40,000 residents depends on the type of event and the location. The size of the city limits the number of people who can attend, so the likelihood of a large event occurring in a small city may be low. However, smaller events or ones that take place in a public park or other public area may be more popular in small cities due to the limited number of other activities available. Ultimately, the likelihood of an event occurring in a small city depends on the event organizers, their goals, and the size and needs of the city.",
+    "generation": "The likelihood of an event in a small city of 40,000 was Low. Cities with much greater populations typically have much greater spatial and cultural isolation, and while they are not at more risk of catastrophe, the common effects of natural disasters, such as or boat traffic, can have a significant impact on the lives of those living there.\n\nThe impact of an earthquake in an isolated city for severe or prolonged periods can create both physical and mental stress, and can stanch the local systems and resources that have come to mitigate the effects of the disaster.\n\nThe likelihood of an event was also likely low due to geography.",
+    "n_tokens": 126,
+    "time": 8.85827374458313,
+    "seed": 48,
+    "sampling_steps": 256,
+    "max_new_tokens": 128,
+    "max_length": 384
+  },
+  {
+    "source_index": 585,
+    "instruction": "Instruction:\nExplain why you should give anonymous feedback.\n\nResponse:",
+    "reference": "Anonymous feedback is important because it allows people to share their thoughts, feelings and opinions without fear of being judged or reprimanded. This encourages honest and open communication and can serve as a valuable tool for learning and problem solving. Anonymous feedback also allows people to express their true opinion without fear of retribution which can provide valuable insights that would not come to light otherwise. Additionally, it can help build trust between team members and can prevent conflicts created by people feeling marginalized by their co-workers.",
+    "generation": "Giving anonymous feedback is rather important for a large project. Your feedback as an anonymous expert can help to give a better insight into the progress of the project. You would be able to know through a detailed review process all the operational aspects and potentialities that they have to offer. Your feedback could be also tracked down and incorporated into estimates of progress. It can be used to discuss work needs, with the help of understand what benefit you get from making making changes. It can also help in making more informed decisions and and effort-wise functioning of your team.\n\nIf you don't give such anonymous feedback, it can be extremely difficult to",
+    "n_tokens": 128,
+    "time": 9.267786026000977,
+    "seed": 49,
+    "sampling_steps": 256,
+    "max_new_tokens": 128,
+    "max_length": 384
+  },
+  {
+    "source_index": 942,
+    "instruction": "Instruction:\nRead the following sentences and suggest an appropriate title for the text.\n\nInput:\nThe impact of new technology on businesses cannot be underestimated. With the emergence of cloud computing, many companies have implemented digital processes which have helped them increase their efficiency and speed up their decision-making.\n\nResponse:",
+    "reference": "The Benefits of Cloud Computing for Businesses.",
+    "generation": "\"A Digital Process for Business - Implementing Productive Inefficiencies through Cloud Computing\"\nDigital technologies such as Google, Amazon and SAP have made use of and are being used to significantly improve and manage the businesses that they integrate. Cloud computing has enabled businesses to easily adopt digital processes, resulting in a faster processmaking speed and value to their customers being the highest possible. Additionally, cloud computing has empowered businesses to be lean and fast, adding business value, by eliminating traditional infrastructure, administration and logistical departments.",
+    "n_tokens": 102,
+    "time": 8.335926055908203,
+    "seed": 50,
+    "sampling_steps": 256,
+    "max_new_tokens": 128,
+    "max_length": 384
+  },
+  {
+    "source_index": 165,
+    "instruction": "Instruction:\nPass the input sentence through a stemmer to stem each of the words.\n\nInput:\nHe was running hastily in the park.\n\nResponse:",
+    "reference": "He was run hastili in the park.",
+    "generation": "He was running keenly in the park. Directly implied:\nHe was quickly - a casual observation, hinting a sly hint of truth:\nAn immediate clue is an admission.\n\nNo joke: \nHe was running hastily in the park.\nNo accidental inference\n\nBut was it a clever reference?\n\nYes.\n\nMore inappropriate suggestion:\nHe was walking keenly in the park.\nUrgencies:\nWow, this sounds like an inappropriate comment.",
+    "n_tokens": 100,
+    "time": 8.468440055847168,
+    "seed": 51,
+    "sampling_steps": 256,
+    "max_new_tokens": 128,
+    "max_length": 384
+  }
+]

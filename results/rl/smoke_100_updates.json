@@ -1,0 +1,51 @@
+{
+  "advantage_std": 0.940288245677948,
+  "baseline_evaluation": {
+    "metric": -1.056640625,
+    "regularized_reward": -1.056640625,
+    "reward": -1.056640625,
+    "sampled_kl": 6.5519539020897355e-06
+  },
+  "baseline_regularized_reward": -1.056640625,
+  "config": "configs/sepo_128.yaml",
+  "config_signature": "70021020901a9e55b8bd3a9dc28082f3abc2c6cbdbfbc326e774d9280940540d",
+  "final_evaluation": {
+    "metric": 0.10869790613651276,
+    "regularized_reward": 0.10869790613651276,
+    "reward": 0.10870361328125,
+    "sampled_kl": 0.0002852511534001678
+  },
+  "final_regularized_reward": 0.10869790613651276,
+  "format_version": 1,
+  "gates": {
+    "actor_parameters_changed": true,
+    "advantage_has_signal": true,
+    "all_metrics_finite": true,
+    "clipping_not_saturated": true,
+    "completed_100_updates": true,
+    "gradient_norm_controlled": true,
+    "heldout_not_regressed": true,
+    "kl_stable": true,
+    "ratio_stable": true,
+    "runtime_viable": true
+  },
+  "head_kl_mean": 1.0846387499441335e-05,
+  "mean_step_time_seconds": 4.717133125551045,
+  "parameter_delta": 0.00010389089584350586,
+  "passed": true,
+  "peak_allocated_gib": 17.74807643890381,
+  "production_budget_hours": 7.5,
+  "projected_updates": 5723,
+  "tail_clipped_fraction": 0.0,
+  "tail_kl_mean": 0.0030454305449893583,
+  "tail_ratio_mean": 0.9995469689369202,
+  "total_smoke_seconds": 506.84192117117345,
+  "training_summary": {
+    "completed_updates": 100,
+    "elapsed_seconds": 471.7133125551045,
+    "mean_step_time_seconds": 4.7170649829879405,
+    "requested_updates": 100,
+    "stopped_for_time": false
+  },
+  "updates": 100
+}

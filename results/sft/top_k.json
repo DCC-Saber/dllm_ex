@@ -1,0 +1,17 @@
+[
+  {
+    "metric": 0.5405547201633454,
+    "step": 9000,
+    "path": "outputs/sedd_medium_rescue_dse_full_8ep/checkpoints/best_step_9000.pt"
+  },
+  {
+    "metric": 0.5551317036151886,
+    "step": 10500,
+    "path": "outputs/sedd_medium_rescue_dse_full_8ep/checkpoints/best_step_10500.pt"
+  },
+  {
+    "metric": 0.5591719359159469,
+    "step": 8500,
+    "path": "outputs/sedd_medium_rescue_dse_full_8ep/checkpoints/best_step_8500.pt"
+  }
+]

@@ -1,0 +1,122 @@
+[
+  {
+    "source_index": 542,
+    "instruction": "Instruction:\nProvide the definition of a \"festival\".\n\nResponse:",
+    "reference": "A festival is an event typically celebrated by a community and centering on some characteristic aspect of that community and its religion or culture, often marked as a local or national holiday, mela, or eid.",
+    "generation": "A festival is an organized or unusual social gathering of a group of people, where entertainment, music, events and experiences are typically held during a given month.",
+    "n_tokens": 31,
+    "time": 11.013107299804688,
+    "seed": 42,
+    "sampling_steps": 256,
+    "max_new_tokens": 128,
+    "max_length": 384
+  },
+  {
+    "source_index": 618,
+    "instruction": "Instruction:\nConstruct a programming code to reverse a string\n\nResponse:",
+    "reference": "// Sample code to reverse a string \nString inputString = \"Hello World\";\n \nStringBuilder sb = new StringBuilder();\n \nfor(int i = inputString.length() - 1; i >= 0; i--){\n    sb.append(inputString.charAt(i));\n}\n \nString reversedString = sb.toString();\nSystem.out.println(reversedString);\n// Output: dlroW olleH",
+    "generation": "def method(\nstring, text): \n     line1 = \n      line2 = \n     text != ''\n  return line1  \n   \ntext =    loop = {\n      line2 = \n      line1 = \n   return ''\n  if line1:\n     text * line1 * loop\n      reverse()\n \n  \n\n}\n\ns =   print(spi.reverse)",
+    "n_tokens": 127,
+    "time": 8.347283124923706,
+    "seed": 43,
+    "sampling_steps": 256,
+    "max_new_tokens": 128,
+    "max_length": 384
+  },
+  {
+    "source_index": 816,
+    "instruction": "Instruction:\nArrange the set in lexicographical order.\n\nInput:\n{\"apples\", \"bananas\", \"pears\", \"oranges\"}\n\nResponse:",
+    "reference": "{\"apples\", \"bananas\", \"oranges\", \"pears\"}",
+    "generation": "{\"apples\", bananas, \"poles\", oranges, berries}",
+    "n_tokens": 14,
+    "time": 8.317814111709595,
+    "seed": 44,
+    "sampling_steps": 256,
+    "max_new_tokens": 128,
+    "max_length": 384
+  },
+  {
+    "source_index": 68,
+    "instruction": "Instruction:\nWrite a short story about battling evil forces\n\nResponse:",
+    "reference": "Once upon a time there was an ancient kingdom plagued by dark and powerful forces. The people had been living in fear for years, until one day a brave young warrior stepped forward to fight against the evil forces. He was equipped with special magical weapons, and with help from the people of the kingdom, he was able to vanquish the evil forces and restore peace to the kingdom.",
+    "generation": "There once was a place of peace. There was a river of bright light rolling over a peaceful village. The locals could hear the rhythm, heads nodding in prayer. And soon, everyone who saw the lights shining, everything was interrupted by a movement of dread. The community was filled with awe and terror, but the force of evil did not seem able to overwhelm it. But what the survivors did they do? How would the community move forward? They all had a simple answer: They had their faith and determination. These qualities would be needed to resist the tide of darkness.",
+    "n_tokens": 115,
+    "time": 8.354073286056519,
+    "seed": 45,
+    "sampling_steps": 256,
+    "max_new_tokens": 128,
+    "max_length": 384
+  },
+  {
+    "source_index": 94,
+    "instruction": "Instruction:\nFind 3 quotes from 'Harry Potter and the Sorcerer's Stone'.\n\nResponse:",
+    "reference": "1. \"It does not do to dwell on dreams and forget to live.\" -Albus Dumbledore \n2. “It matters not what someone is born, but what they grow to be.” -Albus Dumbledore \n3. “Happiness can be found, even in the darkest of times, if one only remembers to turn on the light.” -Dumbledore",
+    "generation": "'Harry Potter and the Sorcerer's Stone' contains several quotes from \"The Sorcerer\", including the passage titled \"Nordic Forbidden Forest\", which reads \"One light shines through the darkness. Its charm is found to solve riddles, and it pokes the pithies and brings great power. Travelling in the darkest places offers great rewards. There are challenges to overcome, each brings adventure and wonder - great power awaits in the unknown. It is safe to trust that the light will shine through unknown realms. Mastering it is as easy as learning magic.\"",
+    "n_tokens": 113,
+    "time": 8.43526840209961,
+    "seed": 46,
+    "sampling_steps": 256,
+    "max_new_tokens": 128,
+    "max_length": 384
+  },
+  {
+    "source_index": 215,
+    "instruction": "Instruction:\nName five popular NLP applications.\n\nResponse:",
+    "reference": "Five popular applications of NLP are sentiment analysis, text summarization, text classification, question answering, and dialogue systems.",
+    "generation": "Five popular NLP applications include machine language classification, semantic image recognition, language processing between humans and computer models, and human-machine collaboration.",
+    "n_tokens": 28,
+    "time": 8.304878950119019,
+    "seed": 47,
+    "sampling_steps": 256,
+    "max_new_tokens": 128,
+    "max_length": 384
+  },
+  {
+    "source_index": 60,
+    "instruction": "Instruction:\nFind the likelihood of an event.\n\nInput:\nThe likelihood of an event occurring in a small city with a population of 40,000 residents.\n\nResponse:",
+    "reference": "The likelihood of an event occurring in a small city with a population of 40,000 residents depends on the type of event and the location. The size of the city limits the number of people who can attend, so the likelihood of a large event occurring in a small city may be low. However, smaller events or ones that take place in a public park or other public area may be more popular in small cities due to the limited number of other activities available. Ultimately, the likelihood of an event occurring in a small city depends on the event organizers, their goals, and the size and needs of the city.",
+    "generation": "The likelihood of an event in a small city of 40,000 residents is likely to be much greater if people have been planning ahead and making sure their homes are prepared. It may also be the case that the surrounding area contains significant issues, such as crime or traffic which can have a significant impact on the lives of those living there. Families may have already prepared or set up an account waiting for help. Additionally, consider the event plan used to set up the event and work with local volunteers to coordinate arrangements and try to mitigate the effects of the event.\n\nFor more information, please visit affect3GWene.org.",
+    "n_tokens": 126,
+    "time": 8.559374570846558,
+    "seed": 48,
+    "sampling_steps": 256,
+    "max_new_tokens": 128,
+    "max_length": 384
+  },
+  {
+    "source_index": 585,
+    "instruction": "Instruction:\nExplain why you should give anonymous feedback.\n\nResponse:",
+    "reference": "Anonymous feedback is important because it allows people to share their thoughts, feelings and opinions without fear of being judged or reprimanded. This encourages honest and open communication and can serve as a valuable tool for learning and problem solving. Anonymous feedback also allows people to express their true opinion without fear of retribution which can provide valuable insights that would not come to light otherwise. Additionally, it can help build trust between team members and can prevent conflicts created by people feeling marginalized by their co-workers.",
+    "generation": "Giving anonymous feedback is important because: \n1. Your feedback could help you provide something helpful to your team.\n\n2. It can provide valuable insider information, allowing others to gain a better understanding of your ideas and explore misunderstandings - anonymously. \n3. Your feedback could help you refine your role and improve your skills - as long as you don't discuss personal matters, it can also provide a great benefit to others in making making changes.\n\n4. Repos can lower expectations and give you an increased sense of personal responsibility.",
+    "n_tokens": 111,
+    "time": 8.627447843551636,
+    "seed": 49,
+    "sampling_steps": 256,
+    "max_new_tokens": 128,
+    "max_length": 384
+  },
+  {
+    "source_index": 942,
+    "instruction": "Instruction:\nRead the following sentences and suggest an appropriate title for the text.\n\nInput:\nThe impact of new technology on businesses cannot be underestimated. With the emergence of cloud computing, many companies have implemented digital processes which have helped them increase their efficiency and speed up their decision-making.\n\nResponse:",
+    "reference": "The Benefits of Cloud Computing for Businesses.",
+    "generation": "Delivering Digital Benefits for Business: Implementing Productive Inefficiencies with Cloud Computing \nDigital technologies have increased productivity, allowing decisions to be made faster because businesses are actively prioritizing their activities and using the resources that they have. Cloud computing has brought speed to the workflow of businesses, resulting in more flexibility to get products and materials to their customers at the highest speed. Additionally, cloud computing has empowered businesses to develop lean and agile process with tangible value, compared to traditional office solutions. Its use helps businesses provide their customers with faster, more secure and reliable online services, and increases the overall speed of their decision-making process.",
+    "n_tokens": 127,
+    "time": 8.637679100036621,
+    "seed": 50,
+    "sampling_steps": 256,
+    "max_new_tokens": 128,
+    "max_length": 384
+  },
+  {
+    "source_index": 165,
+    "instruction": "Instruction:\nPass the input sentence through a stemmer to stem each of the words.\n\nInput:\nHe was running hastily in the park.\n\nResponse:",
+    "reference": "He was run hastili in the park.",
+    "generation": "He was running rushedly in the park. Run: Run: Determinedly",
+    "n_tokens": 16,
+    "time": 8.930652379989624,
+    "seed": 51,
+    "sampling_steps": 256,
+    "max_new_tokens": 128,
+    "max_length": 384
+  }
+]

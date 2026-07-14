@@ -1,0 +1,17 @@
+[
+  {
+    "metric": 1.06787109375,
+    "step": 800,
+    "path": "best_step_800.pt"
+  },
+  {
+    "metric": 1.052978515625,
+    "step": 1400,
+    "path": "best_step_1400.pt"
+  },
+  {
+    "metric": 0.98681640625,
+    "step": 1600,
+    "path": "best_step_1600.pt"
+  }
+]
